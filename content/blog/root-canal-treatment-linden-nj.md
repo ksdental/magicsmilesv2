@@ -8,6 +8,7 @@ excerpt: "Learn how root canal treatment in Linden, NJ, can save a natural tooth
 featuredImage: "../../assets/images/general-dentistry/endodontics/hero.jpg"
 date: "2026-11-30T17:00:00Z"
 dateLabel: "Nov 30, 2026"
+normalHeadings: true
 ---
 
 <p>A root canal is one of the most reliable ways to relieve pain from an infected or damaged tooth while keeping the natural tooth in place. At Magic Smile Dental, we provide root canal treatment in Linden, NJ, along with other endodontic procedures. Below, we explain what causes pulp problems, which symptoms to watch for, and how treatment works at our office.</p>

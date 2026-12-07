@@ -8,6 +8,7 @@ excerpt: "Explore full mouth reconstruction in Linden, NJ, including treatment o
 featuredImage: "../images/allon4-journey.jpg"
 date: "2026-11-30T17:00:00Z"
 dateLabel: "Nov 30, 2026"
+normalHeadings: true
 ---
 
 <p>Full mouth reconstruction is a broad treatment approach that rebuilds or replaces the teeth throughout the mouth when decay, damage, wear, or tooth loss affects many teeth at once. At Magic Smile Dental, we plan full mouth reconstruction in Linden, NJ, by bringing restorative and cosmetic treatments together under a single coordinated strategy. Below, we explain who may benefit, which treatments can be involved, and how the process unfolds.</p>
