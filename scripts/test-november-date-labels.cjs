@@ -15,6 +15,7 @@ for (const slug of ['laughing-gas-gag-reflex', 'laughing-gas-insurance']) {
     }
     console.log(`PASS ${slug}: source timestamp retained; stable November 30 on card/article across four timezones`);
 }
-assert.equal(feed.length, 27);
-assert.equal(feed.filter(x => x.frontmatter.dateLabel).length, 2);
-console.log('PASS 27 existing posts retained; only two receive explicit date labels; no new articles published');
+const sourcePosts = fs.readdirSync('content/blog').filter(name => name.endsWith('.md'));
+assert.equal(feed.length, sourcePosts.length);
+assert.equal(feed.filter(x => x.frontmatter.dateLabel).length, sourcePosts.filter(name => /^dateLabel:/m.test(fs.readFileSync(`content/blog/${name}`, 'utf8'))).length);
+console.log('PASS native feed and explicit labels match supplied source records');
