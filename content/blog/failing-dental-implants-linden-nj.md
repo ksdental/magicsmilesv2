@@ -8,6 +8,7 @@ excerpt: "Recognize signs of failing dental implants in Linden, NJ, understand p
 featuredImage: "../images/comprehensive-dental-exam.jpg"
 date: "2026-11-30T17:00:00Z"
 dateLabel: "Nov 30, 2026"
+normalHeadings: true
 ---
 
 <p>Implants replace missing teeth reliably, but the tissues that hold them, the gums and the jawbone, still depend on good care. At Magic Smile Dental, we treat failing dental implants in Linden, NJ, including implants affected by peri-implantitis. Below, we explain why implants run into trouble, which signs deserve attention, and how laser treatment can help protect an implant.</p>

@@ -8,6 +8,7 @@ excerpt: "Learn about dental bridges in Linden, NJ, including traditional and im
 featuredImage: "../images/dental-crown.jpg"
 date: "2026-11-30T17:00:00Z"
 dateLabel: "Nov 30, 2026"
+normalHeadings: true
 ---
 
 <p>A dental bridge permanently spans the space where one or more teeth are missing, bringing back comfortable chewing, clear speech, and a complete smile. At Magic Smile Dental, we place dental bridges in Linden, NJ, including traditional and implant-supported designs. Below, we explain how bridges work, which types are available, and how to care for one.</p>

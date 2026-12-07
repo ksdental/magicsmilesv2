@@ -147,7 +147,7 @@ const ArticleWrapper = styled.article`
     }
 `;
 
-const ArticleContent = styled.div`
+const ArticleContent = styled.div<{ $normalHeadings?: boolean }>`
     font-family: 'Montserrat', sans-serif;
     font-size: 1rem;
     line-height: 180%;
@@ -173,6 +173,12 @@ const ArticleContent = styled.div`
             font-size: 1.875rem;
         }
     }
+
+    ${({ $normalHeadings }) =>
+        $normalHeadings &&
+        `h2, h3, h4, h5, h6, h2 strong, h3 strong, h4 strong, h5 strong, h6 strong {
+            font-weight: 400;
+        }`}
 
     p {
         margin: 0 0 24px;
@@ -234,6 +240,7 @@ type DataProps = {
             excerpt: string;
             date: string;
             dateLabel?: string;
+            normalHeadings?: boolean;
             featuredImageAlt?: string;
             featuredImage: {
                 childImageSharp: {
@@ -261,7 +268,11 @@ export default function BlogPost({ data }: PageProps<DataProps>) {
                 <HeroContent>
                     <CategoryBadge>{frontmatter.category}</CategoryBadge>
                     <HeroTitle>
-                        <strong>{frontmatter.title}</strong>
+                        {frontmatter.normalHeadings ? (
+                            frontmatter.title
+                        ) : (
+                            <strong>{frontmatter.title}</strong>
+                        )}
                     </HeroTitle>
                     {frontmatter.date && (
                         <HeroDate data-testid="text-blog-date">
@@ -277,7 +288,10 @@ export default function BlogPost({ data }: PageProps<DataProps>) {
             </HeroSection>
             <ArticleWrapper>
                 <BackLink to="/blog/">Back to Blog</BackLink>
-                <ArticleContent dangerouslySetInnerHTML={{ __html: html }} />
+                <ArticleContent
+                    $normalHeadings={frontmatter.normalHeadings}
+                    dangerouslySetInnerHTML={{ __html: html }}
+                />
             </ArticleWrapper>
         </Fragment>
     );
@@ -307,6 +321,7 @@ export const query = graphql`
                 excerpt
                 date
                 dateLabel
+                normalHeadings
                 featuredImageAlt
                 featuredImage {
                     childImageSharp {
