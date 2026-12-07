@@ -7,6 +7,7 @@ featuredImageAlt: "Clinician adjusting a blue inhalation mask on a woman reclini
 excerpt: "Learn when laughing gas may help dental gagging, what the evidence does and does not show, and how to discuss a workable treatment plan with your dentist."
 featuredImage: "../images/dental-inhalation-mask-depositphotos-137083636.jpg"
 date: "2026-11-30T17:00:00Z"
+dateLabel: "Nov 30, 2026"
 ---
 
 Laughing gas may reduce a strong gag reflex enough for some people to tolerate dental care, but it does not guarantee that gagging will stop. The likely benefit depends on what triggers the response, the procedure being attempted, and whether nitrous oxide is suitable for the patient. A dentist can assess those factors before choosing an approach.
