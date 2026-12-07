@@ -233,6 +233,7 @@ type DataProps = {
             category: string;
             excerpt: string;
             date: string;
+            dateLabel?: string;
             featuredImageAlt?: string;
             featuredImage: {
                 childImageSharp: {
@@ -264,11 +265,12 @@ export default function BlogPost({ data }: PageProps<DataProps>) {
                     </HeroTitle>
                     {frontmatter.date && (
                         <HeroDate data-testid="text-blog-date">
-                            {new Date(frontmatter.date).toLocaleDateString('en-US', {
-                                year: 'numeric',
-                                month: 'short',
-                                day: 'numeric',
-                            })}
+                            {frontmatter.dateLabel ||
+                                new Date(frontmatter.date).toLocaleDateString('en-US', {
+                                    year: 'numeric',
+                                    month: 'short',
+                                    day: 'numeric',
+                                })}
                         </HeroDate>
                     )}
                 </HeroContent>
@@ -304,6 +306,7 @@ export const query = graphql`
                 category
                 excerpt
                 date
+                dateLabel
                 featuredImageAlt
                 featuredImage {
                     childImageSharp {
