@@ -88,7 +88,9 @@ const Card = styled(Link)`
     border-radius: 4px;
     overflow: hidden;
     box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    transition:
+        transform 0.3s ease-in-out,
+        box-shadow 0.3s ease-in-out;
     text-decoration: none;
     color: inherit;
     -webkit-tap-highlight-color: transparent;
@@ -242,6 +244,7 @@ type BlogPost = {
         category: string;
         excerpt: string;
         date: string;
+        dateLabel?: string;
         featuredImageAlt?: string;
         featuredImage: {
             childImageSharp: {
@@ -304,7 +307,10 @@ export default function BlogPage({ data }: PageProps<DataProps>) {
                                     {image && (
                                         <GatsbyImage
                                             image={image}
-                                            alt={post.frontmatter.featuredImageAlt || post.frontmatter.title}
+                                            alt={
+                                                post.frontmatter.featuredImageAlt ||
+                                                post.frontmatter.title
+                                            }
                                         />
                                     )}
                                 </CardImageWrapper>
@@ -313,14 +319,15 @@ export default function BlogPage({ data }: PageProps<DataProps>) {
                                         <CardDate
                                             data-testid={`text-date-${post.frontmatter.slug}`}
                                         >
-                                            {new Date(post.frontmatter.date).toLocaleDateString(
-                                                'en-US',
-                                                {
-                                                    year: 'numeric',
-                                                    month: 'short',
-                                                    day: 'numeric',
-                                                }
-                                            )}
+                                            {post.frontmatter.dateLabel ||
+                                                new Date(post.frontmatter.date).toLocaleDateString(
+                                                    'en-US',
+                                                    {
+                                                        year: 'numeric',
+                                                        month: 'short',
+                                                        day: 'numeric',
+                                                    }
+                                                )}
                                         </CardDate>
                                     )}
                                     <CardTitle>{post.frontmatter.title}</CardTitle>
@@ -359,6 +366,7 @@ export const query = graphql`
                     category
                     excerpt
                     date
+                    dateLabel
                     featuredImageAlt
                     featuredImage {
                         childImageSharp {
