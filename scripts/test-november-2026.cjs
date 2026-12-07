@@ -40,3 +40,23 @@ for (const slug of slugs) {
 }
 assert.equal(feed.length, 31);
 console.log('PASS all 27 historical posts retained; four new articles registered');
+const crypto = require('node:crypto');
+const cheerio = require('cheerio');
+const fixtures = require('./fixtures/november-2026-verbatim.json');
+for (const expected of fixtures) {
+    const page = JSON.parse(fs.readFileSync(`public/page-data/blog/${expected.slug}/page-data.json`, 'utf8')).result.data.markdownRemark;
+    const $ = cheerio.load(page.html);
+    const body = $('h2,h3,p').map((_, el) => $(el).text().trim().replace(/\s+/g, ' ')).get().join(' ');
+    assert.equal(crypto.createHash('sha256').update(body).digest('hex'), expected.body_sha256, `${expected.slug}: supplied DOCX wording`);
+    assert.equal(page.frontmatter.title, expected.title);
+    assert.equal($('h2,h3,p').length, expected.blocks);
+    assert.equal($('a[href="tel:+19084865000"]').length, 1);
+    assert.equal($('a[href="https://maps.app.goo.gl/7XTczYaKjLG96ANq8"]').length, 1);
+    const external = $('a').filter((_, a) => /^https?:/.test($(a).attr('href')) && !new URL($(a).attr('href')).hostname.endsWith('lindennjdentist.com'));
+    assert.equal(external.length, expected.external_links);
+    external.each((_, a) => {
+        assert.equal($(a).attr('target'), '_blank');
+        for (const token of ['noopener', 'noreferrer']) assert.ok($(a).attr('rel').split(/\s+/).includes(token));
+    });
+    console.log(`PASS ${expected.slug}: exact original wording, H1, block count, phone, Maps and new-tab links`);
+}
