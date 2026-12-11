@@ -89,4 +89,4 @@ No. Candidacy depends on factors such as medical history, medications, airway co
 
 ## Discuss Sedation Options With Magic Smile Dental
 
-If dental anxiety makes treatment difficult, [Magic Smile Dental](/) in Linden can explain the sedation options it currently provides and whether they fit your needs. The practice’s published information describes nitrous oxide sedation; for questions about IV or other parenteral methods, ask the team directly. You can [request an appointment](/contact-us/), [view Magic Smile Dental on Google](https://maps.app.goo.gl/k1vHiQzefDGzn6ju5) for location information, or call [908-641-3622](tel:+19086413622).
+If dental anxiety makes treatment difficult, [Magic Smile Dental](/) in Linden can explain the sedation options it currently provides and whether they fit your needs. The practice’s published information describes nitrous oxide sedation; for questions about IV or other parenteral methods, ask the team directly. You can [request an appointment](/contact-us/), [view Magic Smile Dental on Google](https://maps.app.goo.gl/k1vHiQzefDGzn6ju5) for location information, or call [(908) 486-5000](tel:+19084865000).

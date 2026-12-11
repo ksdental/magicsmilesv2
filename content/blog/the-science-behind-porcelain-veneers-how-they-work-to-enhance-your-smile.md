@@ -40,7 +40,7 @@ When considering porcelain veneers, choosing a skilled dentist is paramount. Dr.
 
 If you’re ready to explore how porcelain veneers can transform your smile, now is the perfect time to take action. Schedule a consultation with Dr. Anatoly Bensianoff at Magic Smile Dental today. With comprehensive care under one roof, advanced implant dentistry, and affordable, flexible financing, achieving your dream smile has never been more accessible.
 
-Contact us at [(908) 743-8041](tel:9087438041), or visit our website to learn more about our porcelain veneers services at [Magic Smile Dental](/cosmetic-dentistry/porcelain-veneers/). You can also find us on Google Maps at [this link](https://maps.app.goo.gl/QiAV96coovL9x3AK9). We look forward to helping you achieve the smile you've always wanted!
+Contact us at [(908) 486-5000](tel:+19084865000), or visit our website to learn more about our porcelain veneers services at [Magic Smile Dental](/cosmetic-dentistry/porcelain-veneers/). You can also find us on Google Maps at [this link](https://maps.app.goo.gl/QiAV96coovL9x3AK9). We look forward to helping you achieve the smile you've always wanted!
 
 For any inquiries, don’t hesitate to [contact Magic Smile Dental](https://www.lindennjdentist.com/contact-us/).
   

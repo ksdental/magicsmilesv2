@@ -31,7 +31,7 @@ The next tray is not automatically the right answer. In some situations, the pre
 
 A new tray can feel snug, but an aligner that will not seat, repeatedly pops off, or causes unusually strong pain should not be forced. Tell the office which tray was lost, how many days it had been worn, and whether the previous or next tray is available.
 
-Not sure which tray to wear? Use the [Magic Smile Dental contact page](/contact-us/) or call [Magic Smile Dental at (908) 263-8241](tel:+19082638241) for case-specific guidance.
+Not sure which tray to wear? Use the [Magic Smile Dental contact page](/contact-us/) or call [Magic Smile Dental at (908) 486-5000](tel:+19084865000) for case-specific guidance.
 
 ## What If the Aligner Cracks but Still Fits?
 
@@ -59,4 +59,4 @@ Do not use heat, glue, trimming, or other do-it-yourself methods to repair an al
 
 An evaluation may be appropriate when no available tray fits, an attachment has come off, the aligner is cutting the tissue, pain is unexpected or severe, or treatment has been interrupted long enough that tooth position may have changed.
 
-Magic Smile Dental offers Invisalign care in Linden, NJ. [Schedule a consultation](/contact-us/) or call [Magic Smile Dental at (908) 263-8241](tel:+19082638241) for help.
+Magic Smile Dental offers Invisalign care in Linden, NJ. [Schedule a consultation](/contact-us/) or call [Magic Smile Dental at (908) 486-5000](tel:+19084865000) for help.

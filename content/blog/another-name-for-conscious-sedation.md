@@ -86,4 +86,4 @@ Terminology varies because older terms, informal patient-facing phrases, formal 
 
 ## Get Clear Answers About Sedation Before Treatment
 
-If anxiety is making dental care harder, the team at [Magic Smile Dental](/) can discuss the sedation approach currently available on its website and what you can expect during treatment. You can [request an appointment](/contact-us/), [view Magic Smile Dental on Google](https://maps.app.goo.gl/k1vHiQzefDGzn6ju5) for location details, or call [908-641-3622](tel:+19086413622).
+If anxiety is making dental care harder, the team at [Magic Smile Dental](/) can discuss the sedation approach currently available on its website and what you can expect during treatment. You can [request an appointment](/contact-us/), [view Magic Smile Dental on Google](https://maps.app.goo.gl/k1vHiQzefDGzn6ju5) for location details, or call [(908) 486-5000](tel:+19084865000).
