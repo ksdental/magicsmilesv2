@@ -90,4 +90,4 @@ Start with the written explanation of the denial and ask the insurer to identify
 
 ## Ask about your options before treatment
 
-To discuss nitrous and request office-specific fee information, [contact the dental team](/contact-us/) at [Magic Smile Dental](/). The practice is at 515 North Wood Ave, Suite 102, Linden, NJ 07036. [View the practice on Google Maps](https://maps.app.goo.gl/k1vHiQzefDGzn6ju5) for location details, or call [(908) 743-8041](tel:+19087438041). Have your plan information available so the conversation can address your circumstances.
+To discuss nitrous and request office-specific fee information, [contact the dental team](/contact-us/) at [Magic Smile Dental](/). The practice is at 515 North Wood Ave, Suite 102, Linden, NJ 07036. [View the practice on Google Maps](https://maps.app.goo.gl/k1vHiQzefDGzn6ju5) for location details, or call [(908) 486-5000](tel:+19084865000). Have your plan information available so the conversation can address your circumstances.

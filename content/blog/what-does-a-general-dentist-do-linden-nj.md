@@ -84,4 +84,4 @@ Some general dental practices care for a broad age range, while certain children
 
 ## Ready to plan your next visit?
 
-If you want to discuss ongoing dental care in Linden, [request an appointment with Magic Smile Dental](/contact-us/), [view Magic Smile Dental on Google](https://maps.app.goo.gl/44SyTZnkU1WKX8G6A) for location information, or call 908-641-3622.
+If you want to discuss ongoing dental care in Linden, [request an appointment with Magic Smile Dental](/contact-us/), [view Magic Smile Dental on Google](https://maps.app.goo.gl/44SyTZnkU1WKX8G6A) for location information, or call (908) 486-5000.

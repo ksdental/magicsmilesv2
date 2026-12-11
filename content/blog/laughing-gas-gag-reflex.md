@@ -77,4 +77,4 @@ Nausea and vomiting are possible, even though nitrous may help with gagging. Gag
 
 ## Discuss a plan for more manageable dental care
 
-If gagging has disrupted past appointments, [contact the team](/contact-us/) at [Magic Smile Dental](/) to explain the difficulty and ask whether an evaluation for nitrous is appropriate. The office is at 515 North Wood Ave, Suite 102, Linden, NJ 07036. [Find the practice on Google Maps](https://maps.app.goo.gl/k1vHiQzefDGzn6ju5) or call [(908) 743-8041](tel:+19087438041) to discuss the next step.
+If gagging has disrupted past appointments, [contact the team](/contact-us/) at [Magic Smile Dental](/) to explain the difficulty and ask whether an evaluation for nitrous is appropriate. The office is at 515 North Wood Ave, Suite 102, Linden, NJ 07036. [Find the practice on Google Maps](https://maps.app.goo.gl/k1vHiQzefDGzn6ju5) or call [(908) 486-5000](tel:+19084865000) to discuss the next step.

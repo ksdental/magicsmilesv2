@@ -82,4 +82,4 @@ Contact the dental office rather than automatically waiting for the routine visi
 
 ## Ready to plan your next visit?
 
-Request an appointment with Magic Smile Dental, [view the practice on Google](https://maps.app.goo.gl/44SyTZnkU1WKX8G6A) for location information, or call 908-641-3622.
+Request an appointment with Magic Smile Dental, [view the practice on Google](https://maps.app.goo.gl/44SyTZnkU1WKX8G6A) for location information, or call (908) 486-5000.

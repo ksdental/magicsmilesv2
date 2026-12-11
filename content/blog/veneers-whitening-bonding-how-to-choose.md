@@ -63,4 +63,4 @@ The best option depends on whether your primary concern is tooth color, shape, c
 
 Ask what problem each recommended treatment is intended to solve, whether natural tooth structure must be changed, how existing restorations affect the plan, what maintenance is expected, what alternatives exist, and whether alignment or oral-health treatment should happen first.
 
-To discuss cosmetic dentistry in Linden, NJ, [schedule a consultation with Magic Smile Dental](/contact-us/) or call [Magic Smile Dental at (908) 263-8241](tel:+19082638241).
+To discuss cosmetic dentistry in Linden, NJ, [schedule a consultation with Magic Smile Dental](/contact-us/) or call [Magic Smile Dental at (908) 486-5000](tel:+19084865000).
